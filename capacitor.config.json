@@ -1,0 +1,8 @@
+{
+  "appId": "ru.calculator.app",
+  "appName": "Калькулятор",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
